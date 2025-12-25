@@ -1,0 +1,43 @@
+/* Общие настройки */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333; background: #f9f9f9; scroll-behavior: smooth; }
+.container { max-width: 1100px; margin: auto; padding: 0 20px; }
+.section { padding: 60px 0; }
+h2 { text-align: center; margin-bottom: 40px; font-size: 2.2rem; color: #2c3e50; }
+
+/* Шапка */
+header { background: #fff; height: 70px; display: flex; align-items: center; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+nav { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+.logo { font-size: 1.5rem; font-weight: bold; color: #3498db; }
+.nav-links { display: flex; list-style: none; }
+.nav-links li { margin-left: 30px; }
+.nav-links a { text-decoration: none; color: #2c3e50; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: #3498db; }
+
+/* Hero секция */
+.hero { 
+    background: linear-gradient(rgba(44, 62, 80, 0.8), rgba(44, 62, 80, 0.8)), url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80') center/cover;
+    height: 60vh; display: flex; align-items: center; justify-content: center; text-align: center; color: white;
+}
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 10px; }
+.btn { background: #3498db; color: white; padding: 12px 25px; text-decoration: none; border-radius: 5px; display: inline-block; transition: 0.3s; border: none; cursor: pointer; }
+.btn:hover { background: #2980b9; }
+
+/* О школе */
+.about-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 40px; align-items: center; }
+.about-stats { display: grid; grid-template-columns: 1fr; gap: 20px; }
+.stat-card { background: #fff; padding: 20px; border-radius: 10px; text-align: center; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+.stat-card h3 { color: #3498db; font-size: 2rem; }
+
+/* Новости */
+.news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+.news-card { background: #fff; padding: 25px; border-radius: 10px; border-left: 5px solid #3498db; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+.news-date { font-size: 0.8rem; color: #7f8c8d; margin-bottom: 10px; }
+
+/* Контакты */
+.contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+.contact-form { display: flex; flex-direction: column; gap: 15px; }
+input, textarea { padding: 12px; border: 1px solid #ddd; border-radius: 5px; width: 100%; }
+textarea { height: 100px; }
+
+footer { background: #2c3e50; color: white; text-align: center; padding: 30px 0; margin-top: 40px; }
